@@ -857,83 +857,6 @@
   {
    "claim_id": "claim-037",
    "verdict": "Can't be checked",
-   "score": 0.0,
-   "confidence": "low",
-   "evidence": [],
-   "explanation_plain": "No public record exists to test this. What would be needed: a measured public record that matches the wording of the claim.",
-   "text_features": {
-    "annual_wording": false,
-    "future_target": false,
-    "hedged": [],
-    "no_number": false,
-    "no_boundary": false,
-    "years_named": [
-     2025,
-     2025
-    ]
-   },
-   "score_parts": {
-    "physical_gap": 0.0,
-    "annual_wording": 0.0,
-    "future_target": 0.0,
-    "hedged": 0.0,
-    "no_number": 0.0,
-    "no_boundary": 0.0
-   }
-  },
-  {
-   "claim_id": "claim-038",
-   "verdict": "Can't be checked",
-   "score": 0.3,
-   "confidence": "low",
-   "evidence": [],
-   "explanation_plain": "No public record exists to test this. What would be needed: a verified yearly emissions inventory for the company that includes the power its data centers draw hour by hour.",
-   "text_features": {
-    "annual_wording": false,
-    "future_target": true,
-    "hedged": [],
-    "no_number": true,
-    "no_boundary": true,
-    "years_named": [
-     2040
-    ]
-   },
-   "score_parts": {
-    "physical_gap": 0.0,
-    "annual_wording": 0.0,
-    "future_target": 0.15,
-    "hedged": 0.0,
-    "no_number": 0.1,
-    "no_boundary": 0.05
-   }
-  },
-  {
-   "claim_id": "claim-039",
-   "verdict": "Can't be checked",
-   "score": 0.15,
-   "confidence": "low",
-   "evidence": [],
-   "explanation_plain": "No public record exists to test this. What would be needed: a measured public record that matches the wording of the claim.",
-   "text_features": {
-    "annual_wording": false,
-    "future_target": false,
-    "hedged": [],
-    "no_number": true,
-    "no_boundary": true,
-    "years_named": []
-   },
-   "score_parts": {
-    "physical_gap": 0.0,
-    "annual_wording": 0.0,
-    "future_target": 0.0,
-    "hedged": 0.0,
-    "no_number": 0.1,
-    "no_boundary": 0.05
-   }
-  },
-  {
-   "claim_id": "claim-040",
-   "verdict": "Can't be checked",
    "score": 0.05,
    "confidence": "low",
    "evidence": [],
@@ -956,7 +879,7 @@
    }
   },
   {
-   "claim_id": "claim-041",
+   "claim_id": "claim-038",
    "verdict": "Can't be checked",
    "score": 0.15,
    "confidence": "low",
@@ -982,7 +905,7 @@
    }
   },
   {
-   "claim_id": "claim-042",
+   "claim_id": "claim-039",
    "verdict": "Can't be checked",
    "score": 0.2,
    "confidence": "low",
@@ -1008,7 +931,7 @@
    }
   },
   {
-   "claim_id": "claim-043",
+   "claim_id": "claim-040",
    "verdict": "Can't be checked",
    "score": 0.15,
    "confidence": "low",
@@ -1032,7 +955,7 @@
    }
   },
   {
-   "claim_id": "claim-044",
+   "claim_id": "claim-041",
    "verdict": "Holds on paper only",
    "score": 0.48,
    "confidence": "high",
@@ -1071,7 +994,7 @@
    }
   },
   {
-   "claim_id": "claim-045",
+   "claim_id": "claim-042",
    "verdict": "Holds on paper only",
    "score": 0.48,
    "confidence": "high",
@@ -1110,7 +1033,7 @@
    }
   },
   {
-   "claim_id": "claim-046",
+   "claim_id": "claim-043",
    "verdict": "Holds on paper only",
    "score": 0.53,
    "confidence": "high",
@@ -1149,7 +1072,7 @@
    }
   },
   {
-   "claim_id": "claim-047",
+   "claim_id": "claim-044",
    "verdict": "Can't be checked",
    "score": 0.25,
    "confidence": "low",
@@ -1175,7 +1098,7 @@
    }
   },
   {
-   "claim_id": "claim-048",
+   "claim_id": "claim-045",
    "verdict": "Can't be checked",
    "score": 0.25,
    "confidence": "low",
@@ -1201,7 +1124,7 @@
    }
   },
   {
-   "claim_id": "claim-049",
+   "claim_id": "claim-046",
    "verdict": "Can't be checked",
    "score": 0.1,
    "confidence": "low",
@@ -1227,7 +1150,7 @@
    }
   },
   {
-   "claim_id": "claim-050",
+   "claim_id": "claim-047",
    "verdict": "Can't be checked",
    "score": 0.2,
    "confidence": "low",

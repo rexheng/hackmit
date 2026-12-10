@@ -1004,8 +1004,8 @@
      "pue_grade": null,
      "wue": null,
      "wue_grade": null,
-     "talk_grade": "D",
-     "claims_checked": 3,
+     "talk_grade": null,
+     "claims_checked": 0,
      "state_tax_certificates": 0
     },
     {
@@ -1197,9 +1197,9 @@
      "id": "talk",
      "name": "STRAIGHT TALK",
      "grade": "D",
-     "plain_big": "0 of 7",
+     "plain_big": "0 of 4",
      "plain_unit": "owner claims confirmed",
-     "plain": "0 hold on paper only \u00b7 0 don't hold up \u00b7 7 can't be checked.",
+     "plain": "0 hold on paper only \u00b7 0 don't hold up \u00b7 4 can't be checked.",
      "technical": [
       {
        "label": "Score",

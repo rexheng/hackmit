@@ -234,33 +234,6 @@
   "target_year": null
  },
  {
-  "owner": "Equinix",
-  "url": "https://sustainability.equinix.com/environment/",
-  "source_kind": "marketing",
-  "text": "Our strategy centers on expanding clean and renewable energy (96% coverage across its retail IBX data centers in 2025), implementing energy efficiency initiatives ($36M invested in 2025), piloting low-carbon energy solutions and collaborating with suppliers to address embodied carbon across our value chain.",
-  "claim_type": "other",
-  "basis": "annual",
-  "target_year": null
- },
- {
-  "owner": "Equinix",
-  "url": "https://sustainability.equinix.com/environment/",
-  "source_kind": "marketing",
-  "text": "We have SBTi-approved targets to reach net-zero by 2040.",
-  "claim_type": "net_zero",
-  "basis": "unspecified",
-  "target_year": 2040
- },
- {
-  "owner": "Equinix",
-  "url": "https://sustainability.equinix.com/environment/",
-  "source_kind": "marketing",
-  "text": "We have externally validated science-based emissions reductions targets that guide how we decarbonize our business through alternative energy solutions, clean and renewable energy sources and collaborating with our suppliers.",
-  "claim_type": "other",
-  "basis": "unspecified",
-  "target_year": null
- },
- {
   "owner": "Digital Realty",
   "url": "https://www.digitalrealty.com/about/sustainability",
   "source_kind": "marketing",
