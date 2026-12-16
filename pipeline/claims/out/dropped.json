@@ -1,5 +1,17 @@
 [
  {
+  "owner": "Amazon Web Services",
+  "text": "we'll return more water to communities and the environment than we use in our data center operations",
+  "url": "https://sustainability.aboutamazon.com/natural-resources/water",
+  "why": "quote is not a word for word substring of the page text"
+ },
+ {
+  "owner": "Amazon Web Services",
+  "text": "In 2025, AWS was 75% of the way towards water positive, up from 53% in 2024",
+  "url": "https://sustainability.aboutamazon.com/natural-resources/water",
+  "why": "quote is not a word for word substring of the page text"
+ },
+ {
   "owner": "Meta",
   "text": "Since 2020, we have matched 100% of our annual electricity use with new clean and renewable energy.",
   "url": "https://sustainability.atmeta.com/energy/",
