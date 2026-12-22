@@ -1,5 +1,5 @@
 {
- "retrieved": "2026-12-22T14:03Z",
+ "retrieved": "2026-12-22T23:08Z",
  "every": "6 hours",
  "feeds": [
   {
@@ -9,7 +9,7 @@
   },
   {
    "kind": "Local news",
-   "count": 55,
+   "count": 56,
    "what": "headlines by county, GDELT then Google News"
   },
   {
