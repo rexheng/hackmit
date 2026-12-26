@@ -1,5 +1,5 @@
 {
- "retrieved": "2026-12-26T13:06Z",
+ "retrieved": "2026-12-26T21:51Z",
  "source": "GDELT DOC 2.0 API",
  "counties": {
   "48113": [
@@ -254,17 +254,17 @@
     "via": "Google News RSS"
    },
    {
+    "title": "Texas Cities and Counties Forgo $1 Billion in Taxes To Data Centers in Exchange for Few Job Guarantees",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPYmJjVUVPMTVnOWVUdEMtSzBBUVdBSGVibUcwOEdqeWdSUFFkczJocWNnd2Jab3NfbmQ4QXpsemZxaVZzR1F1NjBqM1AtWlhvb3VYOXloT1l2cTVpMDJFRVVlQTdDN2hhSjNYbkJJa1JvRHpZRGhYczlWZmV0Rl9XSkpGcndxRW0zZXRkbFR2WGVPSkJwOGdNYS10WFJucW8zWWhOdUpOaURpRllCbnJEQ2FJWjVNX1NKRk5ISlZMZUo?oc=5",
+    "outlet": "Pulitzer Center",
+    "seen": "17 Nov 2026",
+    "via": "Google News RSS"
+   },
+   {
     "title": "'Building Red Oak's future:' City Council approves revised Compass data center plans after divided meeting",
     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNEVSTDc3eU0zalhQMzNtdzU5UHp0dHVURzJDOFJZSXdWaGt1TkRUaHR2Vi0tcV84UnphV1hUdTBQdzFWeWF3OTRGOFZ3bmFjZlozR1VxOUtORUxjbmFwXzNxNDdRTXc0M1pTYzk1R01aYWxWdktRckRKTFpOUWVzRjFiRldJREQxOFE4Q3JsVHFOT1FSaEpfZXBRbDY?oc=5",
     "outlet": "Dallas News",
     "seen": "18 Nov 2026",
-    "via": "Google News RSS"
-   },
-   {
-    "title": "2 hurt after ATV hits portable toilet at Red Oak data center site - FOX 4 News Dallas-Fort Worth",
-    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1Ic1RGNXpPb2xqNm1GbUJvbVhLOW5ucXF5ajBvUWdXQTBTWkRmTWo5V25tVDFSU0pKazNhcV8tXy1ULTBqb3M3QlpVWDVfemd6QzVxM3FSWTYzZFF0NU5xajJYdzRmYTBNTjFr0gFwQVVfeXFMTjY3alh1RWdJLVNRRHVWelpob0dFSjJ4UkVUczJSTjFSbnQzVFoySjhxenREVWFWQW0zWHZ2X3VPRFVXM1d0Y0RSZVV0Z2xfNzhYV0xOeHpuS1hiNkQ5enBtaVlRUVFGSEhHa2F1bnBPeQ?oc=5",
-    "outlet": "FOX 4 News Dallas-Fort Worth",
-    "seen": "17 Nov 2026",
     "via": "Google News RSS"
    }
   ],
@@ -274,13 +274,6 @@
     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRUVlZzFWY1hxWFVEREJRcmZEMnNGcmN6NnBnRVAxREE0V3J3ajFyOGJ6S0Y0T1ZZR3h0Z09nU3RSczhMdkFmVXpWN2VZY01rWXZ3M0ltbTJQM3Zqd0VmVUdQdWdPUWIwRVNRYU93dzhEdWNjZnFRdFl6NElrQkp3R19VcGhfRDZJMzZxLVhzV0FSNXVqblFZUVJNS18tR0ZRckltcF95bUk?oc=5",
     "outlet": "The Texas Dispatch",
     "seen": "19 Nov 2026",
-    "via": "Google News RSS"
-   },
-   {
-    "title": "Texas data center tax breaks continue despite Abbott's call to end them",
-    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVndhVFl1RkNGUGRGdjRFek5LNlZqdTJXd2Q4TUd0a1l2bTltN04za0Z1WENkQ0s5b29XcFdDZnpnclFrUk9PQmpPUUt0RHF6N0tlX1FRV1ZFVHN2SGpISjN5WDJ0NEVkNjdUc2kzeWttZkh0a2JNSlRkRndrYnRqZjlhbWprdVpZZ1RnczRpVDl4OXhIeWNpZDBkYnFyejhQS2c1WFVzUmdUbEk?oc=5",
-    "outlet": "CBS News",
-    "seen": "08 Dec 2026",
     "via": "Google News RSS"
    },
    {
@@ -351,6 +344,13 @@
     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOYmRuMEZiNmxscTNHdDB6MFhRRlo0bndWa3JMc0hndEtGa3h4M080dDV4TEgzRlYwZkJUclRVQ0w5SGlGM2J3ZkhWV3kwMTJVb3RBeTItdFRZT3hTSDg5Uy1mU0c3NHVfZzlXS0xDNWI5dHRuMm9JWlkwZGZvdVJqNTVBd1ltMkhVeFhJd25tV0t0RHp0djY0RnRtOXR5ekhuSGoyTGZBSHhtWHU4Nnl3bHhWX3JhRl9EX0ZheVRhTTlpOW5wOVAxSklmbFRlbjZXdVlSd2tCWQ?oc=5",
     "outlet": "Dallas Express",
     "seen": "08 Nov 2026",
+    "via": "Google News RSS"
+   },
+   {
+    "title": "Council restricts data center development",
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOdk11M3JhVXRSUzdvaVJkd2Njc1QwQTQyc09XSVZ0OXNFdGxkS29OSWtFdFJONHBFQ2VIVEo4Y25jQy1pMzgyWDhKSE1lZ1ZXUkF0Z0Vqbm5hYUxvYmUwSFNvdHphVzBSaGFxOXg3bGNxemxNQ3FOT1hPZEJjSTJ2YXd2TUxHUQ?oc=5",
+    "outlet": "Murphy Monitor",
+    "seen": "10 Dec 2026",
     "via": "Google News RSS"
    }
   ],
