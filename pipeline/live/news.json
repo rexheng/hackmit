@@ -1,5 +1,5 @@
 {
- "retrieved": "2026-12-28T06:37Z",
+ "retrieved": "2026-12-28T22:29Z",
  "source": "GDELT DOC 2.0 API",
  "counties": {
   "48113": [
@@ -90,76 +90,88 @@
   ],
   "48029": [
    {
-    "title": "Democratic Socialists Are Profiting From the Misery the Left Created",
-    "url": "https://townhall.com/columnists/josephchalfant/2026/12/25/democratic-socialists-are-profiting-from-the-misery-the-left-created-n2688561",
-    "outlet": "townhall.com",
-    "seen": "20261225T101500Z"
+    "title": "Why data centers are moving into rural Texas towns",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5TQ0hVUkMwM3dLdjF2OFZhSWF2dzlMMlhvZVMwbm9ZT0pGYmdkNklVSmVzZUJjamVtNEtybFJERGNVS0YydjZmR1NHenVVcWtKSml0UEVLenI1X3Z3NzRleDczcEdJOWxjYUEzUEJJZk9JU2FJQWRWMFFENXg?oc=5",
+    "outlet": "San Antonio Report",
+    "seen": "29 Nov 2026",
+    "via": "Google News RSS"
    },
    {
-    "title": "Texas lawmaker bills propose to end tax breaks for data centers",
-    "url": "https://www.ksat.com/news/local/2026/12/02/texas-lawmakers-bills-propose-to-end-tax-breaks-for-data-centers/",
-    "outlet": "ksat.com",
-    "seen": "20261202T030000Z"
+    "title": "San Antonio City Council Sets New Data Center Regulations",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQQ3V0Sk1ReWsyTUM1bFV2ck1WaFdJOHdXX1l6WWZpTFdDUVRZR2tDZklRRzZlTk5sRElwb2ZoVndFZldvdHlMMzRJdkxsTnpmNG81Z3VFQXRXc3pkLWNkcVQ1UU1tdDlsRmswbGd5SkRPOFhVQ05tZ0dpNVluUEthYzVCS2p1SFZOM0pRNTExTVNXQ0lKOWc?oc=5",
+    "outlet": "Texas Scorecard",
+    "seen": "30 Oct 2026",
+    "via": "Google News RSS"
    },
    {
-    "title": "Data center growth is migrating to rural areas in the state . How it going so far . ",
-    "url": "https://www.tpr.org/economy-and-labor/2026-11-29/data-center-growth-is-migrating-to-rural-areas-in-the-state-how-its-going-so-far",
-    "outlet": "tpr.org",
-    "seen": "20261129T183000Z"
+    "title": "San Antonio data centers reshape neighborhoods, raising noise concerns - San Antonio Express-News",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQcHVlTmUzNmVVVm14QmowY0RNeVcydXNvUWFNOHdDQ2R6N1pSb2RlVlllSFA4dlF3T1N2cDFBeVNLT05kdUhxNkNtWTRhREhCOHA2Nkk3dWZPNjRKRGk5RHRMc3JPaEZScmtwOTBlQTRGem9HZi1KRjh2NS1iX2FXdTZkZ2lOTjZMMTdhNnhYYW1wNndFNlNNVWFB?oc=5",
+    "outlet": "San Antonio Express-News",
+    "seen": "23 Nov 2026",
+    "via": "Google News RSS"
    },
    {
-    "title": "Pitman sought a billion gallons a year . Its wells faced a cutoff . The water board changed the rule . ",
-    "url": "https://lufkindailynews.com/news/local/pitman-sought-a-billion-gallons-a-year-its-wells-faced-a-cutoff-the-water-board/article_633a228d-1ccb-59a9-8e25-e6aa1afb81c5.html",
-    "outlet": "lufkindailynews.com",
-    "seen": "20261128T001500Z"
+    "title": "Texas Data Centers: 492 Facilities Across 85 Counties",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE93VE43WEZQMFRBR3hLNDBQTDZYN2k1WEY1Ry00cV9GSXlNaXBHUElFZTZjUFdYWmkzQUFjMjFob3VKSEFQN3RpbkhvY0tmODVmYm5XN0lzMFRrUWFKN2c?oc=5",
+    "outlet": "Electric Choice",
+    "seen": "18 Dec 2026",
+    "via": "Google News RSS"
    },
    {
-    "title": "Data center construction keeps driving U . S . manufacturing",
-    "url": "https://www.marketplace.org/story/2026/11/24/data-center-construction-keeps-driving-us-manufacturing",
-    "outlet": "marketplace.org",
-    "seen": "20261125T031500Z"
-   },
-   {
-    "title": "Texas Republicans spent billions lowering property taxes . What can Democrats do differently ? ",
-    "url": "https://www.texarkanagazette.com/news/2026/nov/23/texas-republicans-spent-billions-lowering/",
-    "outlet": "texarkanagazette.com",
-    "seen": "20261124T033000Z"
-   },
-   {
-    "title": "Texas resumes data center permit reviews before ERCOT community impact report is out",
-    "url": "https://news4sanantonio.com/news/local/texas-resumes-data-center-permit-reviews-before-ercot-community-impact-report-is-out",
-    "outlet": "news4sanantonio.com",
-    "seen": "20261120T033000Z"
+    "title": "The rules and risks are changing for Texas data centers",
+    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOY0ZzaFpNOEJhMnVCLXAxeWZBRVFUbHNzTjUwdURPZkc0OC1raGNlX3pxQ2VlWU9NaEM0S3Q0RUY5U1k1N2tHSlBJWU01MzlqT2FEREx5bDlZZi05ckhySXUtWlBsN3BlTENvRlJBU0xfUjRtdm5GQjdtdlRROW04Q2hkZ0dBQ0ZxNWdSX1R4YjhlNlJEU3ZKS0wxcld1WWE4bUszVWFXTGZSVFkzRDI1WkFrZDVYY1c5MGROTnM4azRtZklhYWpmX042U2t2eGFWNXBqR2tvSng?oc=5",
+    "outlet": "Reed Smith LLP",
+    "seen": "05 Dec 2026",
+    "via": "Google News RSS"
    },
    {
     "title": "Texas resumes data center permit reviews before ERCOT community impact report is out",
-    "url": "https://foxsanantonio.com/newsletter-daily/texas-resumes-data-center-permit-reviews-before-ercot-community-impact-report-is-out",
-    "outlet": "foxsanantonio.com",
-    "seen": "20261120T024500Z"
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQY2U3V2h2R0lhYzZGZUlCdDdzTjlrUU5WRngtQ2RhbExvYUk5c08zbFVpaWp1ZlpXU0p1WlJaQUVCZFFIeUkwb1VtNkhrb3U0dG0ybGV2ZzhLc0pJR2F3c0JuTUhmTUdrcmM0SE0zZ1V5RU4xaFRSRV9ZYTJNc1VHa1d1dkRpUi1CWV92VS1XN24wNXZFY051QVN5RlQ2NHJnQ2s4UVAtSDUyZWdxYzM0Wkp6ZDdMMGktMHExTTA0ZUI?oc=5",
+    "outlet": "WOAI",
+    "seen": "19 Nov 2026",
+    "via": "Google News RSS"
    },
    {
-    "title": "\u524d\u77bb\u5168\u7403\u4ea7\u4e1a\u65e9\u62a5 \uff1a \u5929\u5bab\u5c06\u8fce\u9996\u4f4d\u5916\u7c4d\u822a\u5929\u5458 _ \u4ea7\u7ecf _ \u524d\u77bb\u7ecf\u6d4e\u5b66\u4eba",
-    "url": "https://t.qianzhan.com/caijing/detail/261109-e14d77f4.html",
-    "outlet": "t.qianzhan.com",
-    "seen": "20261110T050000Z"
+    "title": "Data Centers and AI in Texas",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9POS1seE9xWGN6V1JuUURuMzFnSC1Pb3JIU2hOcnR6LWNmYWtudVl3M3ZJSUk1MmF1WENqbDVGc0MwOEZ2V1N1R05VVjFZZ2JPb0ZLOGw4MmlEaEpkci1US3lDUHNHRm1OeFVwU253?oc=5",
+    "outlet": "Public Citizen",
+    "seen": "14 Dec 2026",
+    "via": "Google News RSS"
    },
    {
-    "title": "Hyperscale data centers and powerful opposition testimony",
-    "url": "https://www.hendersondispatch.com/archives/hyperscale-data-centers-and-powerful-opposition-testimony/article_d73042a8-4c54-516d-94d2-ba344390a5bf.html",
-    "outlet": "hendersondispatch.com",
-    "seen": "20261110T003000Z"
+    "title": "Texas Authorizes 10-Block, 2.58-GW Power Plant for AI Campus - Engineering News-Record",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOWndfSjZZMGoxMjN3Y0ROQ3Zkdjc5djNhN3VwT1Rrd3FNRVJoU2lBVkkzUE9HR0JONzhqM0hhYmhBMjNBaVJiRnA3bkVzWkhfaTFzQ3NQYUM0MWZENDJGRmVKMEhuY29fYk5RaWtXUG13TXdLSkJOWU9ac2hOY1VZT3pIN3cyTm9zY2dPOGRrMGZpTG5WVkRiVg?oc=5",
+    "outlet": "Engineering News-Record",
+    "seen": "25 Nov 2026",
+    "via": "Google News RSS"
    },
    {
-    "title": "\uc564\ud2b8\ub85c\ud53d , \ub370\uc774\ud130\uc13c\ud130 \uc804\ub825 \uc9c1\uc811 \uacf5\uae09 ... \uac00\uc2a4 \ubc1c\uc804\uae30 4 . 6\uc870\uc6d0\uc5d0 \ud655\ubcf4",
-    "url": "https://www.etnews.com/20261109000006",
-    "outlet": "etnews.com",
-    "seen": "20261109T010000Z"
+    "title": "City Council votes for new data center regulations",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNb2NBRGVGc0RtN2NEdVNfX2MzWEs0Ym13UV9QX1ctSnhxQmVWQWxwSFFCbEZXaWJxdkxjeXVaaE1RWDRaWmhxRW4yX05yaVV4MkJ2M0RIeGl4ajV3R1hrWklWTkt1ME5ZTEllOEItNFNBSXdKeUFpRm16UGhMc1N1NldxcUpnUnEwQ2E0UERIREo4LVU?oc=5",
+    "outlet": "The Paisano",
+    "seen": "03 Nov 2026",
+    "via": "Google News RSS"
    },
    {
-    "title": "Anthropic\u65a5\u8d4434\u4ebf\u7f8e\u5143\u91c7\u8d2d\u71c3\u6c14\u53d1\u7535\u8bbe\u5907 \uff0c \u4e3a\u6570\u636e\u4e2d\u5fc3\u4f9b\u7535",
-    "url": "https://wallstreetcn.com/articles/3785493",
-    "outlet": "wallstreetcn.com",
-    "seen": "20261108T160000Z"
+    "title": "Texas data center boom: What it could mean for S.A.\u2019s power grid",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNXh4Y0lBa0ZiZWV3QmF6YXFRNmtyRFNGNXhmUUhXRUV5alpJczFpZDM4SUE5N3FZd3dMZ2VmRDlLc1RPbTBFZnJtZXVJQWwwTU05QTc3U0M0TTl1RG9TWGR3Y0dxbWJic2lnTk5WT0JLWWgteFRuZXBBeEJDb29ELTVoMmxJRzRfVEt4RVN4VmpWSk5RTFBZWDJSdWo?oc=5",
+    "outlet": "MySA",
+    "seen": "18 Dec 2026",
+    "via": "Google News RSS"
+   },
+   {
+    "title": "Land & Expand: Texas\u2019 AI Boom Meets a New Political Reality",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVWtBb3BzZXlaeWE1VU5XeW9vN3lrZnZodjZBUHVEOWJDdWNka1lEMGw4ZWdQSWNncFBZYmdTWVZPcER5WlBsdHdNaUZseXE2OHhacjRFQ01NLVY2QVBPZzNIcXZ3X3JhSVNwQTZkdDlJRU5oMjFGaGdCdmJkQkd2azRJRnhIcEQ2V3hQb3FSXzViOWNaQ05pSmFkMlhQU1FvRnI3T1YwbGRJdTJGdUdhUk85M0t5eGQ0djVJUFRMUQ?oc=5",
+    "outlet": "Data Center Frontier",
+    "seen": "09 Nov 2026",
+    "via": "Google News RSS"
+   },
+   {
+    "title": "Texas resumes data center environmental reviews as regulatory fight continues",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPYW1LNnRpMG9fQWEyMXdrQU1GZXN5cXJjZW9sNXJueWpQR1Y2Q0RKQlFKY1MyQnNmWmVEdzVOZmFBVW8wY2Z3X0I2TU9sUlY5NlRzYUZ1dFVPeXFybjNCUTRobkwyOElJZHRvLU1HOWRXeHZiaE9yZXdWMkdkeXZRSGppMTlxR082QUZMb0JCQ2FWOUU?oc=5",
+    "outlet": "The Real Deal",
+    "seen": "18 Nov 2026",
+    "via": "Google News RSS"
    }
   ],
   "48453": [
@@ -178,13 +190,6 @@
     "via": "Google News RSS"
    },
    {
-    "title": "Could Democrats' election wins reshape Texas data center tax policy?",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNdWNmS3NRSFNVZmoxZ25hdlcwUG5uOGhCd0ZsSXpvb0ZwQVlubHhyTVE0UVFaMmo0Z0FZR2V1blhMa1lLakhZSDJTSGcyYUszTGFFX0M4NlRTQnJ0UWhnbFBiU2R4d2RReFhxWDRWTDFMTmpPR2p2OHVOcHY5TVBhR3l2VGFKQ2ZPbkoyNlVMRUFFZVgwUXltOUtDYXdZZTVx?oc=5",
-    "outlet": "KEYE",
-    "seen": "05 Nov 2026",
-    "via": "Google News RSS"
-   },
-   {
     "title": "5 takeaways from ERCOT's data center audit",
     "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNVVlBOGx5ZVJGOERnYnJvZ1JnMnNhdzZmaXgzTVVjcUVEX1cyZXdlTmJ2a0F3NnhzdmJ6TUNHRG5xTkQzajJ1NmFxWVVvZDFWamVKcFZNSkRiRGVMRU43NTExNGJ3UF9RM0dERGpjVWw4Ym9ibDhrLWhtUWhjc0JuVTVzTXdiUGw0aTJhVEc4bFZWUUJYdW56d3dEMjVzWlM1bVA4N0hfYWdIWXJRbDF1TGw0RjNZM2hoemI4eWswOURDOVlkNVYwU0VOemFTMjE4NGpqR1Z3Z3VjYmNBT2VHdEx0dFkyYnNWc3RTcDZJeDRpSHh5QUV3ZmNn?oc=5",
     "outlet": "Community Impact",
@@ -196,6 +201,13 @@
     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOaWZaeG5jaUZKWDkyRjdUMHRpRUtmLXRrY1JQemFyVE5VSXlNckl1TUx2OGxfTzV6Z0ZSMEd0SW1uUlpFaERxSk43MmxwS1ZCZW9tUFBKNnlfaTJ4RXhWdkZSTUFxMFhONjFLZnY1eWtmQ3JYUGZYR25SSHBodHo0dGFRRlBrYkhqUC1WMFlUeEVERjl3VWVnVE9B?oc=5",
     "outlet": "Texas 2036",
     "seen": "03 Dec 2026",
+    "via": "Google News RSS"
+   },
+   {
+    "title": "Could Democrats' election wins reshape Texas data center tax policy?",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNdWNmS3NRSFNVZmoxZ25hdlcwUG5uOGhCd0ZsSXpvb0ZwQVlubHhyTVE0UVFaMmo0Z0FZR2V1blhMa1lLakhZSDJTSGcyYUszTGFFX0M4NlRTQnJ0UWhnbFBiU2R4d2RReFhxWDRWTDFMTmpPR2p2OHVOcHY5TVBhR3l2VGFKQ2ZPbkoyNlVMRUFFZVgwUXltOUtDYXdZZTVx?oc=5",
+    "outlet": "KEYE",
+    "seen": "05 Nov 2026",
     "via": "Google News RSS"
    },
    {
@@ -220,13 +232,6 @@
     "via": "Google News RSS"
    },
    {
-    "title": "How foreign AI slop is exploiting Texas\u2019 data center fight",
-    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbUNOQTRqUko1WktGWDFUZUdiUThwZUFXM3NJRUxzZHdaaHlFU2tLMWlDZi1zQ3owZmZva1dqd0EyQmM4azVwZGZRUFlHZVZfTkNXOTZjUWowc0xJSVpBQ21KY21ZSlpIMGJMNjhkcENmZGdydmxobHNtRzRWaU5pZmJQVTVuX3A2X01aQUZHbWMtZWhEVjluWW1XVXJvcW95N2tONVdPNlByZw?oc=5",
-    "outlet": "Dallas News",
-    "seen": "20 Dec 2026",
-    "via": "Google News RSS"
-   },
-   {
     "title": "ERCOT releases audit results of hundreds of data center projects",
     "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNOWV5UEhKaUE3QjNtSTRrNExYR09qNi1VcnF0NGxRYlNISlQ5T25UaW81dWttcFp5eWJvN2szUVZOZ19UQXlrMmR4eXkyYTNpUjJZTGtydzBoSWhQQURLdEtUZ2tnbTlEcUpkTUlpRDN4SkdQUjExTTBhUDBKWWQyb3lDbVZjVm1nTnNmUFNYb0ppbjVPc1kyeGl2U0JidmoxLVBqY2o1S19VT01MYThsSE5iZ1lUM0pqT05SVmZBTXlFUFhieGlMNkZJX2w3UVNkMko2dGRtRzVMcnFBRGVuSTMtTGFRUW9hTEVnWGFaZEl4TTRxUmdB?oc=5",
     "outlet": "KVUE",
@@ -246,126 +251,236 @@
     "outlet": "KXAN Austin",
     "seen": "03 Dec 2026",
     "via": "Google News RSS"
+   },
+   {
+    "title": "Texas' data center policy could have impact on interest rates",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOMVMwbnptVXlZcWxzaWxLeXlka0xFdUF0MDlUbFZ0LUloTUc0OWNZM1A3ZDhTMEJkT2lYVTE0U2stZnNsV09ZR1hsa1UxNjhkSG5KX0owNVQ2X3hSeW01dXhCNTJFaXV6al9iZXVtZVhLd1pfTl9pbTIwckJXakxiRndZTC1ubnFBRVQ1cTNOQnRlUHhrcEE?oc=5",
+    "outlet": "ABC13 Houston",
+    "seen": "16 Nov 2026",
+    "via": "Google News RSS"
    }
   ],
   "48139": [
    {
-    "title": "It took 3 months to get inside this massive Texas data center here what we saw",
-    "url": "https://www.fox5atlanta.com/news/took-3-months-get-inside-massive-texas-data-center-heres-what-we-saw",
-    "outlet": "fox5atlanta.com",
-    "seen": "20261019T191500Z"
+    "title": "Red Oak data center expansion approved despite community pushback - FOX 4 News Dallas-Fort Worth",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNMENJYXBVLWFsQTIyeHgydHdsdGFJVnktY19odGZfNUk5U0xiajh2cGxqNlRsODRlaUkyaUtfbUVEQmJsUGVrZjBVRXRkbUphTlpSbjFJRkVWX0dOMGN4TElGU3U5YU1TeUdYX2dMcGxzcm9mczFqZ25TRFRoaktMNjItNzNjd3hsVnN1cFMyazhubHZhLW16MjNEUdIBoAFBVV95cUxPbmQ2anRhOEpYVmI5QkNPLXcxMXV0UC1nQnBTWjNSM0s1VnRoSzQ5dTUxN2tMRS1MZ3hfelJUcnJYZVlrYUg0STd3azRSX0ZOVktZTjlMMXdVQ0VjemRlUHBUaGhzcEZuZEl6YXdIc3VYeTlDT1JVdF9Pa243eGVBUFZ6WFJOaFctMUt0NjJGZDcyVVRzSXFYTlhBSFdHT2Rf?oc=5",
+    "outlet": "FOX 4 News Dallas-Fort Worth",
+    "seen": "18 Nov 2026",
+    "via": "Google News RSS"
    },
    {
-    "title": "It took 3 months to get inside this massive Texas data center here what we saw",
-    "url": "https://www.fox4news.com/news/took-3-months-get-inside-massive-texas-data-center-heres-what-we-saw",
-    "outlet": "fox4news.com",
-    "seen": "20261019T173000Z"
+    "title": "Texas was the new epicenter of the AI data center buildout. That might be kaput.",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOcEJJcnItVEJsTFR6cjFwUS1ISF9FX2tpNmJWSU1OS2EzOXJaQjhnRGpTaE96YVZHdzU1VXNmTGJSWnhhWWN1eFp6SXhtNlNGdmVoSUtWbWxNY09BY3Q4RlplUm1MNEVKNF9pcGNlREMzU0pnSzM3QXVTTzlfSjV5emFkMk1TenllYUhDVUNzN29uT2N5UDZQWllPOG5wcTdjTDZfWFRTWGp6aTIxdTlXM2hiVW1teFBuU21CUG9QMklpREVNR1hfMmoxONIB0AFBVV95cUxQMkVSejhoRkZXQlBLVTBPNE1WbHhxTk10TE5vcmdranlJSXdYcjZUeTJfLVhpWGNTQzNuX1lJdzVBVGdEajA2bGVjUFRpVU5STlJNaGhWZ1FXb1Jiek1PZkI1cV9VeE4zWG0tWmpzUTdSWDh1bFAzVEgxMEdtVTVTRjlidTVWNXlIRlplbkZXYnlfV3hqZXdId3pOTHhRbXYyWnJqZ0VmdFI4VWNCRnA2TjNGMDRRdEJHRC1Td0NxR0d5Sm1YYU1fZzJmZGs3b3lO?oc=5",
+    "outlet": "MIT Technology Review",
+    "seen": "04 Nov 2026",
+    "via": "Google News RSS"
    },
    {
-    "title": "It took 3 months to get inside this massive Texas data center here what we saw",
-    "url": "https://foxwilmington.com/it-took-3-months-to-get-inside-this-massive-texas-data-center-heres-what-we-saw/",
-    "outlet": "foxwilmington.com",
-    "seen": "20261019T151500Z"
+    "title": "Red Oak Google data center guide covers four listed companies tied to the Texas city",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA3VkVaaHRFX1FKdHZJZl9ieVhwYzZXOUNQNjh1RXE5WkJVUUZzcEttZmtBV01hX3JwLWJGWm1FZXozZFJ6T3lXUXRQUkVYanJ6dE5BWGM0bkQwQ18zbkpz?oc=5",
+    "outlet": "Mugglehead Investment Magazine",
+    "seen": "10 Dec 2026",
+    "via": "Google News RSS"
    },
    {
-    "title": "It took 3 months to get inside this massive Texas data center here what we saw",
-    "url": "https://www.fox10phoenix.com/news/took-3-months-get-inside-massive-texas-data-center-heres-what-we-saw",
-    "outlet": "fox10phoenix.com",
-    "seen": "20261019T144500Z"
+    "title": "Texas local governments giving up more than $1 billion to data centers",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOdlM3VldFUm5UdFR6U1YxR1haTm5CY1NMd2J1OEpwQmk3LTQ2R0Nfa2JZZnFDblNCQ2FqWG5IdzlQelhrT3FQcHF5WjVYQTNhOWd4Q1RGYlRRRmVaTzJ3cC1mYnFlaXdLZEE0UEFDbC1tMGdTTVpEVHJXM1FiazZfZ3pKOWpRRF9JdzgyNUxn?oc=5",
+    "outlet": "The Texas Tribune",
+    "seen": "17 Nov 2026",
+    "via": "Google News RSS"
    },
    {
-    "title": "Compass Datacenters says AI boom is creating blue - collar jobs in Texas",
-    "url": "https://www.foxnews.com/politics/took-3-months-get-inside-massive-texas-data-center-heres-what-we-saw",
-    "outlet": "foxnews.com",
-    "seen": "20261019T103000Z"
+    "title": "Texas Cities and Counties Forgo $1 Billion in Taxes To Data Centers in Exchange for Few Job Guarantees",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPYmJjVUVPMTVnOWVUdEMtSzBBUVdBSGVibUcwOEdqeWdSUFFkczJocWNnd2Jab3NfbmQ4QXpsemZxaVZzR1F1NjBqM1AtWlhvb3VYOXloT1l2cTVpMDJFRVVlQTdDN2hhSjNYbkJJa1JvRHpZRGhYczlWZmV0Rl9XSkpGcndxRW0zZXRkbFR2WGVPSkJwOGdNYS10WFJucW8zWWhOdUpOaURpRllCbnJEQ2FJWjVNX1NKRk5ISlZMZUo?oc=5",
+    "outlet": "Pulitzer Center",
+    "seen": "17 Nov 2026",
+    "via": "Google News RSS"
+   },
+   {
+    "title": "'Building Red Oak's future:' City Council approves revised Compass data center plans after divided meeting",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNEVSTDc3eU0zalhQMzNtdzU5UHp0dHVURzJDOFJZSXdWaGt1TkRUaHR2Vi0tcV84UnphV1hUdTBQdzFWeWF3OTRGOFZ3bmFjZlozR1VxOUtORUxjbmFwXzNxNDdRTXc0M1pTYzk1R01aYWxWdktRckRKTFpOUWVzRjFiRldJREQxOFE4Q3JsVHFOT1FSaEpfZXBRbDY?oc=5",
+    "outlet": "Dallas News",
+    "seen": "18 Nov 2026",
+    "via": "Google News RSS"
+   },
+   {
+    "title": "2 hurt after ATV hits portable toilet at Red Oak data center site - FOX 4 News Dallas-Fort Worth",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1Ic1RGNXpPb2xqNm1GbUJvbVhLOW5ucXF5ajBvUWdXQTBTWkRmTWo5V25tVDFSU0pKazNhcV8tXy1ULTBqb3M3QlpVWDVfemd6QzVxM3FSWTYzZFF0NU5xajJYdzRmYTBNTjFr0gFwQVVfeXFMTjY3alh1RWdJLVNRRHVWelpob0dFSjJ4UkVUczJSTjFSbnQzVFoySjhxenREVWFWQW0zWHZ2X3VPRFVXM1d0Y0RSZVV0Z2xfNzhYV0xOeHpuS1hiNkQ5enBtaVlRUVFGSEhHa2F1bnBPeQ?oc=5",
+    "outlet": "FOX 4 News Dallas-Fort Worth",
+    "seen": "17 Nov 2026",
+    "via": "Google News RSS"
    }
   ],
   "48085": [
    {
-    "title": "Did You Miss It ? Texas Turns Blue , 37 CAIR Action Picks Win And Dallas Breaks A 48 - Year Streak",
-    "url": "https://www.wbap.com/2026/11/08/did-you-miss-it-texas-turns-blue-37-cair-action-picks-win-and-dallas-breaks-a-48-year-streak/",
-    "outlet": "wbap.com",
-    "seen": "20261108T183000Z"
+    "title": "Transportation Commission to Weigh $13.5 Million in Data Center Road Donations",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRUVlZzFWY1hxWFVEREJRcmZEMnNGcmN6NnBnRVAxREE0V3J3ajFyOGJ6S0Y0T1ZZR3h0Z09nU3RSczhMdkFmVXpWN2VZY01rWXZ3M0ltbTJQM3Zqd0VmVUdQdWdPUWIwRVNRYU93dzhEdWNjZnFRdFl6NElrQkp3R19VcGhfRDZJMzZxLVhzV0FSNXVqblFZUVJNS18tR0ZRckltcF95bUk?oc=5",
+    "outlet": "The Texas Dispatch",
+    "seen": "19 Nov 2026",
+    "via": "Google News RSS"
    },
    {
-    "title": "Did You Miss It ? Texas Turns Blue , 37 CAIR Action Picks Win And Dallas Breaks A 48 - Year Streak",
-    "url": "https://www.klif.com/2026/11/08/did-you-miss-it-texas-turns-blue-37-cair-action-picks-win-and-dallas-breaks-a-48-year-streak/",
-    "outlet": "klif.com",
-    "seen": "20261108T183000Z"
+    "title": "Data center permits in Texas are back under review",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSXdNVk5HRFhQVC1aOWRob2ZpcGpUeHUwSmNsUGowNFoyZndNNzYxQ1phTVZhSW9yM1JqVm0wbkdKQ2sxNXpwbVBPUHNHQ1Y0XzhRTGc3VEtRQWEzbHgxVGFKR0Y3WHE3a2dkU2FZOEdWUUg2N1dIVzRhLUs3el9XT21Hc3B0VXVka1pKUTM3cWw?oc=5",
+    "outlet": "CBS News",
+    "seen": "23 Nov 2026",
+    "via": "Google News RSS"
+   },
+   {
+    "title": "Google data centers reshape rural life in Haskell County TX",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOelpHY2ZjTTF5QVNYRnNLMExFbzB1ZmNoZVdZUEVUTmd4V280Wksyc2tMX2dmLTVfdWJlQlRONEJiU1V2aXVIbHFLdTFKZl9wRGRJRXhDQlRuX005bzFVcEstM0hQQ0pNSmJidER3ZHNjMFI5WWxOTG9peGp6d1dkMHgyRUUxZS1UNzQ5YXo4a21uNE1QNnh0cHFaWERKaEw2b1hDOEVsbw?oc=5",
+    "outlet": "Dallas News",
+    "seen": "19 Nov 2026",
+    "via": "Google News RSS"
+   },
+   {
+    "title": "Political Divisions, Texas Power Struggles and the Future of Data Centers",
+    "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNRkJBamlRbHVKLV95RFIyS3M3aWFOWXZLMl9xQVFHTkhyQlJRNFpqaXN2YUY5UEhEUlNvX3VGb01KSkVkZ1FvNFFVdE13V1RtdllPVnhJc0FGeDc4c2ZTQ2laNXB4ajRtNTFPUkZfM3BIbEtOZVh6WnBwOTJEajR6SjdDY1NYTm1jUFFfYUFZWm0tS0NweUVFUlVoeXkwTFFWVmw2dnNqSWRhczlENmw2ZF9NdC1HVnNTdWFIcEdMczdoVzFpUEhBTmJZZWExWElNakYzaVJ1LXFQSzFmUXZtSDlwY3dsX2lCNjFxMdIB9AFBVV95cUxPZUJNNlZJVWUwNUhBYzJJMFU5ZU1CV09YNVI5V2JyOUJGNi14bVRrVV9SN0ZjaEJERTlwQThZMlgtcG03N1hDOGE4aHNOLTBqbXREcldkSDFVRGlSV1VIaUFzTDlhVDVzUDVvdWVfazNLLWI4OEc2TURqS0l2YnZneVY5UWZLVnV5cHJLdEN5SEFiVnJhRXhNeVVwY0VycmV4QXVQcTNWbTQtTmNkSC1RUHBBbEhQMnJQV3RUS1B4b0ZYbUNrNjRLa21wWHdrMkZDVnlHTzdWNmJtT1J6MGhldUYzVnp2MnJTOHU4WG9KUlF1eW5S?oc=5",
+    "outlet": "Houston Public Media",
+    "seen": "20 Nov 2026",
+    "via": "Google News RSS"
+   },
+   {
+    "title": "Red Oak data center expansion approved despite community pushback - FOX 4 News Dallas-Fort Worth",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNMENJYXBVLWFsQTIyeHgydHdsdGFJVnktY19odGZfNUk5U0xiajh2cGxqNlRsODRlaUkyaUtfbUVEQmJsUGVrZjBVRXRkbUphTlpSbjFJRkVWX0dOMGN4TElGU3U5YU1TeUdYX2dMcGxzcm9mczFqZ25TRFRoaktMNjItNzNjd3hsVnN1cFMyazhubHZhLW16MjNEUdIBoAFBVV95cUxPbmQ2anRhOEpYVmI5QkNPLXcxMXV0UC1nQnBTWjNSM0s1VnRoSzQ5dTUxN2tMRS1MZ3hfelJUcnJYZVlrYUg0STd3azRSX0ZOVktZTjlMMXdVQ0VjemRlUHBUaGhzcEZuZEl6YXdIc3VYeTlDT1JVdF9Pa243eGVBUFZ6WFJOaFctMUt0NjJGZDcyVVRzSXFYTlhBSFdHT2Rf?oc=5",
+    "outlet": "FOX 4 News Dallas-Fort Worth",
+    "seen": "18 Nov 2026",
+    "via": "Google News RSS"
+   },
+   {
+    "title": "Data centers added to city zoning restrictions",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPd2NLTDlqdmVtdGRnUHE1c29IazlwejVGV0tCbjJMOUhUY3prSl9DMVN4ZHFIbUpJYllhTGE5YnBXZTYxSGlCekNIdEJYUHd3U3ZJZHIzX0oyZHFFcDRaM3dfcjJOOFl3N3RObE5qeE5kSlRnNmNmRXFYd25rNjE2d3BKd2lObDdMdHlGeQ?oc=5",
+    "outlet": "Murphy Monitor",
+    "seen": "12 Nov 2026",
+    "via": "Google News RSS"
+   },
+   {
+    "title": "Texas data center tax breaks continue despite Abbott's call to end them",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVndhVFl1RkNGUGRGdjRFek5LNlZqdTJXd2Q4TUd0a1l2bTltN04za0Z1WENkQ0s5b29XcFdDZnpnclFrUk9PQmpPUUt0RHF6N0tlX1FRV1ZFVHN2SGpISjN5WDJ0NEVkNjdUc2kzeWttZkh0a2JNSlRkRndrYnRqZjlhbWprdVpZZ1RnczRpVDl4OXhIeWNpZDBkYnFyejhQS2c1WFVzUmdUbEk?oc=5",
+    "outlet": "CBS News",
+    "seen": "08 Dec 2026",
+    "via": "Google News RSS"
+   },
+   {
+    "title": "Texas data centers bring business gains but higher costs: Dallas Fed",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVERhVW9uWmF2b00wTGhTdGhaaWV5ZmxkRkVvdVl3X1cyNGtMOUxzY2lFUGh4bmNyMGFEb0lxNldmLWJXSzBTTmZnWGYxOUVMdEZ5RDVHTGZXMlA0T052WHI0SEMyY0Z6dnNERGhFQTIyTWVQSWk2ZUxJZ2o3bGtVTlU4bkFmMDM4T0ppUkFPODV6N09FdEV5blZWWTVvNlV2MnFr?oc=5",
+    "outlet": "Dallas News",
+    "seen": "30 Nov 2026",
+    "via": "Google News RSS"
+   },
+   {
+    "title": "Local lawmakers file bills for 2027 legislative session",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQLWVBclhpbWp2RlQwRFZoY1ZKTVR0bnBPR2JPRUZma2VJVTJnTllFQUFCOGRPNmdvQ2pHTVpMUHg0UXdra1FQLXF3QWhuUkdUaDdBMHdUek9JRjAxdWh3N2RSblNmajl2bnVMejBEX084ZzdrVGM5N2hYZjYxVWZhYjFUdmdldDFHSnFXYU54aVYtLUU?oc=5",
+    "outlet": "Wylie News",
+    "seen": "26 Nov 2026",
+    "via": "Google News RSS"
+   },
+   {
+    "title": "Keller reaches nearly $1.9 million settlement over Westlake data center controversy",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMjNLSXFMUGNDT2JyTUcwQUp5dDlPNlpCTmNQS1dKQWFmcGlVaGVqN3VwWk00bGx3eDVNRDBhRF93Zzg3TDZlWlQ0eWVuTkY1OHdzNjhvZzdtS09BcjlrUy15UUM2Z3ctSHY1WndOdmlpV3pMUVlhODZWWmVFa0M0eExNZlhxQ09XUXlibldRS2FMRzdjNjNoeHhiTHh1WjRIRjFtUFcxYVluaVlONDJVMGNlYnJJUGJyY0hn?oc=5",
+    "outlet": "CBS News",
+    "seen": "06 Nov 2026",
+    "via": "Google News RSS"
+   },
+   {
+    "title": "Election changes start at the top",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBhdUJHcmRvTi1aSXlNQVN1WTZnandqTWpMNFppQW1INUVBdXZzUkR3LWhWcTNLTWlFbHh3eldzV1RwZ05DdHF1TmNTLXlYMmN4ekRfU3VfOVJ2V2ZieFJLakVoWFhZWHo1dG1UN3VXLTB6MFl3REpSUk85Zw?oc=5",
+    "outlet": "Murphy Monitor",
+    "seen": "12 Nov 2026",
+    "via": "Google News RSS"
+   },
+   {
+    "title": "Vistra, Diamondback to build $2.3 billion data center in West Texas",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVWRrSm1UcEZhc2ZIWDg3X2lDMWdUY3huSjVXVlpZVWx1NlV6UXVNd0dmNnhLSWdZbC13NWVYbVpnYndjdFJ5TTNTOVoyb1hwS21jYWhMU0tWYmw0aEVvRUhKRVRyZTA0VEduaEl3cDVPUU8zV0pfVk1aRWx6cjVuYkktb211bzFnTV9QNV90VG9tX0lZa0tqSWt0YkdFUzRrbGc?oc=5",
+    "outlet": "Dallas News",
+    "seen": "02 Dec 2026",
+    "via": "Google News RSS"
    }
   ],
   "48": [
    {
-    "title": "Navigating Speed - to - Power in 2027 : Cross Currents Challenge Grids , Utilities and Large Load Customers",
-    "url": "https://www.powermag.com/navigating-speed-to-power-in-2027-cross-currents-challenge-grids-utilities-and-large-load-customers/",
-    "outlet": "powermag.com",
-    "seen": "20261228T023000Z"
+    "title": "Most data centers planned in Texas \u2018have no end-use customer under contract\u2019",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOa1VHREpadEF1U1B2Rnlwby1OMjJmVFRjV3d0UTJ0ZTlyaVJNbXAxS2d1SUI0SmNjRlpuNzQ5SkZGSkViOHBxN1c2RGtjUURpaFhEa0R4ZWhRdlA4bk9BTE9OX0oyTk4wVkVqM0NMQUlGV25mS3pDZ2tmSHZWS3dCOUd4Q3hrRUVsLXNIdV9tOFU5Wmk3XzRITzFhQ2hPTFhPZ3JTdUdjTTdFUVIzajZoak1XUQ?oc=5",
+    "outlet": "Utility Dive",
+    "seen": "11 Dec 2026",
+    "via": "Google News RSS"
    },
    {
-    "title": "Utility and Energy Transmission & Distribution News",
-    "url": "https://www.utilitydive.com/?page=2&_sp=3bd813b6-a95f-40df-b0d7-bbeb74a24066",
-    "outlet": "utilitydive.com",
-    "seen": "20261228T023000Z"
+    "title": "Texas environmental regulator resumes data center permitting following ERCOT review",
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNb2pKamMzQTB6YUNBTXVZQ1VZQUZFck5sTTEyaWp6MXF5XzVfR0d0UEZRQTFUZkViUjdoWUk2ZG9VSDlfNjdibGFCUkZzdG5oUTYxSVpjaDB0RHBNTVIta3V3WnNKWFFEV0tXcm1ab2w4aFN3SWNiaHc1cmtIUVAwMi1tdXB2aHhFeGRtRFlpV25uV2VsNDdMRkI4ZzA0cGlaLXNVaDZMWnI5NzVJek5weERZblc0VW9XZWlBVU5CV1hySDFxVnc?oc=5",
+    "outlet": "Data Center Dynamics",
+    "seen": "18 Nov 2026",
+    "via": "Google News RSS"
    },
    {
-    "title": "\u534e\u5c14\u8857\u89c1\u95fb\u65e9\u9910FM - Radio | 2026\u5e7412\u670828\u65e5",
-    "url": "https://wallstreetcn.com/articles/3788963",
-    "outlet": "wallstreetcn.com",
-    "seen": "20261228T010000Z"
+    "title": "Most Data Centers Planned for Texas Don\u2019t Yet Have Customers",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbDBtNWhWWml2YVNHTWRLdGF1am9Sa201eHJXR0dhSndXZV9OTEdLSEFFMUtLaGRHdmdPZWs3VWtTVmpNcWY4ejN0Qk05RzI3Nmh6YzF5bzBqUDVIUkszNXphdFVCSkt6QS1JUlBHbnFSVF9JY1pMTEFjc1c3WnJmUlI4TEpuQXp0TkdyemxQNy1aSm5PT0prLXg5UzVkeFlGdFdBRWxzS0NYdGhVcm9WaA?oc=5",
+    "outlet": "Bloomberg.com",
+    "seen": "11 Dec 2026",
+    "via": "Google News RSS"
    },
    {
-    "title": "Fights over building power lines to data centers could test the question of who benefits from AI",
-    "url": "https://www.inquirer.com/business/data-centers-electric-transmission-lines-eminent-domain-cases-landowners-fight-public-20261227.html",
-    "outlet": "inquirer.com",
-    "seen": "20261228T000000Z"
+    "title": "Texas power demand could triple over next six years on data center boom, grid operator says",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPaUsza3l1QUpEY0VCYnpDSXcyTzVGOTg1UmNsem5SXzhPUFdRenpGZUZiUlBQMGxUbGxVdDFWVEFmN3I4M0dDZ2pjNjk5T01idzlQaDVxcGw4MlNUREJsbURTTldGNlp6eWp5cUM0TEhNbjN0dUVYSUVUeUdJRTNCVUladGpZWTV0dFRyNVBKWkhtaUpOOTFJU3hsZmk2UWlPT2s2U2hxaGFXRkh6?oc=5",
+    "outlet": "Reuters",
+    "seen": "14 Dec 2026",
+    "via": "Google News RSS"
    },
    {
-    "title": "\u53f0\u80a1\u70ba\u4f55\u906d\u72c2\u8f5f2\u5146 \uff1f \u5433\u5609\u9686\u63ed\u83ef\u723e\u8857\u79bf\u9df9\u5167\u5e55 \u80cc\u5f8c\u85cf\u8f1d\u9054\u5927\u80a1\u6771 - \u8ca1\u7d93",
-    "url": "https://www.chinatimes.com/realtimenews/20261228000018-260410",
-    "outlet": "chinatimes.com",
-    "seen": "20261227T230000Z"
+    "title": "See how water is used in a \u201cclosed-loop\u201d data center",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQakc2UE93b0UzX1UyZWRnWGpJVnlHcGJrUXpWbkU5VmV2amJEME8tYUl4Q2NPd3VsejJTeVlhOE1RcnVWaFoxMlFDb1dYdFFlcWtwRjdBVHdHR2tQRzA4NW5GWkFya3c3T1dUZXlpU2V0bGxtZ0tlcjREWHBQUU1xalY4R1ZBQnFsMWtmQzJWRU9KZw?oc=5",
+    "outlet": "The Texas Tribune",
+    "seen": "16 Dec 2026",
+    "via": "Google News RSS"
    },
    {
-    "title": "Local South Dakota governments debate data centers",
-    "url": "https://www.newscenter1.tv/news/south-dakota/local-south-dakota-governments-debate-data-centers",
-    "outlet": "newscenter1.tv",
-    "seen": "20261227T214500Z"
+    "title": "SpaceX Wins Permit For $24 Bil Texas Data Center Project, Tax Break Rejected",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPSGsxRXhWWDh4LVA2cFdQQlU5S2RjLWJWeHc1emw4LTFmSzNZdGNYMU9QdFZWUVZSekRVcWVaeHZtY2RkVjdOSHd1Nm5meWpydXgyc3pvbU1teGcxbVZjNUFCNnM1RXhhTUpTV2pyVWZkT1ZMZVg3UlB3RlAydzYzeEk4M0tYZE5WVDlBeVRnZGYxX1IxbXJkVFNJSVJvclBEa3JneVhmN3hmaGNJV2tuV2pGR3hXNDlSRjR4M0tXbFpJVDR6WGNkZEdqcw?oc=5",
+    "outlet": "Investor's Business Daily",
+    "seen": "19 Nov 2026",
+    "via": "Google News RSS"
    },
    {
-    "title": "How Toxic Oil Waste Could Become Lifeline For Data Center Boom",
-    "url": "https://www.newsweek.com/data-center-use-toxic-oil-waste-texas-12876736",
-    "outlet": "newsweek.com",
-    "seen": "20261227T214500Z"
+    "title": "Texas reverses course on data center permits after Abbott pause",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTktTRlhWeS1yZDBSb3RwaS1zbnF3N1d6OWdqNHY2dnNuSXVvWk50Z1Y0UUdVYVoyaUlZSE5tOEtJdklRMzRpNVZPOWs5aUduX0FPVWRBSEptSGtpQUgxc05EUWxOVHZDa0ZjaXlOQU9CT3B6SWJDbkxUZ1pSYlNCMmxpandHbWJKOUY5X28ydU5Ld9IBlwFBVV95cUxPYWVDRGMxeEljbkFTRGF1UEpwM1E3c2pYMy1XcXFrT2VsSkRKdjdiYjdqNmFyNzNlTnowTkxOb055M1NIcnAzZC1CZ3lHWl9aZ0RiNjAxZFpJYVMtT1JhTTMtcGtfbUg0MkJXWmd1aUZqcURrTDJfYTJIdDI2UmJnNjlick5jb1hHaU81MHRKd3JtWjcxay1z?oc=5",
+    "outlet": "The Hill",
+    "seen": "18 Nov 2026",
+    "via": "Google News RSS"
    },
    {
-    "title": "Hyliion Lifts 2026 Revenue Outlook to $18 Million",
-    "url": "https://www.fool.com/earnings/takeaways/2026/12/27/hyliion-3-key-takeaways-for-long-term-investors/?source=iedfolrf0000001",
-    "outlet": "fool.com",
-    "seen": "20261227T183000Z"
+    "title": "Texas\u2019 power use could triple by 2032 due to data centers, ERCOT audit finds",
+    "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxONzYwb3NJbVdyNnctQVdUUzhadjNkSzJEczVRa21nN011MUp0ZGNBMDR1bVgzZy1lYkV6SkVKSzFHZVJ1R2VLSURhWTFLbW1MajZGRk1jUUIteVNWTVJOQUFseFl5a21fUHoybFdDY0dHTXNnN2l5a3JwdWdtV1pXZ1JxTEFrTER4ejZ6YzhLOC1Vc2pkTEZNc0thSE5GQi1vQzE0UTRIVmlGWTVzMHNYUTk5Q09idjZzTXlxWW1rT0twcThlNEZXRnE2V2N3S203Wjd3clhtR2lvaDRVZUkzYjNPQ0o2QmRN0gHwAUFVX3lxTE5PWXVvX184RU02Wm45ZEZ5MVNPNjh0aHNTdjNqTnBucmlGVEVfamdieGlOMkxMUDVHNDdQUkd5RWstbWVES0FwYmNmN1ZXUm9peVdGclhsWC1kcDBfcmQzWjNYNUlyRjFtUERvMTNySXU0OVlMMnFic3dMZFJLVURfTGRGX0c2Z0U3Z0JjNHhSZ2pmT2x4eXJSVXdidFB6ZWVUbDgzSlVWTDJVcnY5eTh4bWpaOVNSWXM1VU1wWF9zN1o3cHF4UUJuVGFUTkgzeGQ3WHZLaEZmWlFobjZ2T1RCZWtXUmNmUDh0TVFqUzhLbA?oc=5",
+    "outlet": "Houston Public Media",
+    "seen": "11 Dec 2026",
+    "via": "Google News RSS"
    },
    {
-    "title": "How more public lands are being unlocked for development",
-    "url": "https://www.cbsnews.com/news/how-more-public-lands-are-being-unlocked-for-development/",
-    "outlet": "cbsnews.com",
-    "seen": "20261227T160000Z"
+    "title": "ERCOT releases audit results of hundreds of data center projects",
+    "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNOWV5UEhKaUE3QjNtSTRrNExYR09qNi1VcnF0NGxRYlNISlQ5T25UaW81dWttcFp5eWJvN2szUVZOZ19UQXlrMmR4eXkyYTNpUjJZTGtydzBoSWhQQURLdEtUZ2tnbTlEcUpkTUlpRDN4SkdQUjExTTBhUDBKWWQyb3lDbVZjVm1nTnNmUFNYb0ppbjVPc1kyeGl2U0JidmoxLVBqY2o1S19VT01MYThsSE5iZ1lUM0pqT05SVmZBTXlFUFhieGlMNkZJX2w3UVNkMko2dGRtRzVMcnFBRGVuSTMtTGFRUW9hTEVnWGFaZEl4TTRxUmdB?oc=5",
+    "outlet": "KVUE",
+    "seen": "10 Dec 2026",
+    "via": "Google News RSS"
    },
    {
-    "title": "AI\u51b0\u6cb3\u671f\u8981\u4f86\u4e86 \uff1f \u8f1d\u9054\u4fe1\u8a55\u88ab\u964d \u3001 \u7f8e\u570b\u6700\u56b4\u6676\u7247\u7ba1\u5236 \u9673\u9cf3\u99a8 \uff1a \u9019\u4f9b\u61c9\u93c8\u5df2\u958b\u51fa\u7b2c\u4e00\u69cd | \u5f90\u8389\u96ef | \u65b0\u805e",
-    "url": "https://www.storm.mg/article/11194690",
-    "outlet": "storm.mg",
-    "seen": "20261227T020000Z"
+    "title": "5 takeaways from ERCOT's data center audit",
+    "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNVVlBOGx5ZVJGOERnYnJvZ1JnMnNhdzZmaXgzTVVjcUVEX1cyZXdlTmJ2a0F3NnhzdmJ6TUNHRG5xTkQzajJ1NmFxWVVvZDFWamVKcFZNSkRiRGVMRU43NTExNGJ3UF9RM0dERGpjVWw4Ym9ibDhrLWhtUWhjc0JuVTVzTXdiUGw0aTJhVEc4bFZWUUJYdW56d3dEMjVzWlM1bVA4N0hfYWdIWXJRbDF1TGw0RjNZM2hoemI4eWswOURDOVlkNVYwU0VOemFTMjE4NGpqR1Z3Z3VjYmNBT2VHdEx0dFkyYnNWc3RTcDZJeDRpSHh5QUV3ZmNn?oc=5",
+    "outlet": "Community Impact",
+    "seen": "11 Dec 2026",
+    "via": "Google News RSS"
    },
    {
-    "title": "\u4e01\u677e\u6cc9 \uff1a AI\u62102027\u5e74\u7f8e\u570b\u5169\u9ee8\u65b0\u6230\u5834 \u4e2d\u570b\u7684\u7522\u696d\u58d3\u529b\u8207\u6642\u9593\u7a97\u53e3",
-    "url": "https://www.hkcna.hk/hk/content/s6b30579ae4b08868105dbb9d.html",
-    "outlet": "hkcna.hk",
-    "seen": "20261227T014500Z"
+    "title": "Diamondback commits gas, water management for West Texas data center project",
+    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNTlE4azFsT25wN1ZOWkwzRlAycm9qS0I4WTIwTjBqdkNONFFFYjhIYzBLWWpXNnZCem5HTjY2Ty1vUFRjWTlYTnd2Q3JhX19mZjVkTEtYdzNsSE1qNVlaYTNRQTg4anZkTk55SlRWTXRWRDdkMnFVazRQTlJSZG9vWjNoQTh4LTI5OVpxTkZWYlBOTVJpb1V3dDZkRnpMU0lsVy1TTWJ2dFpWdEliekZiVTlHWUhwTjFlS01CLVpHVjQwcTRLSjNramNHZjNFUHF6eEFidGE3bW9oVjg?oc=5",
+    "outlet": "Oil & Gas Journal",
+    "seen": "02 Dec 2026",
+    "via": "Google News RSS"
    },
    {
-    "title": "Fights over building power lines to data centers could test the question of who benefits from AI",
-    "url": "https://www.texarkanagazette.com/news/2026/dec/26/fights-over-building-power-lines-to-data-centers/",
-    "outlet": "texarkanagazette.com",
-    "seen": "20261226T233000Z"
+    "title": "Texas County Blocks Tax Break for SpaceX Data Center",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxObF91Y2F4WFFJdU9nQmpYM3lodHlXaUlGc2NhUVZwY19sNklQYnBwWHA1QXJ0ZUNmWk96Ml9xY0JaWTUzVEFBYmc2enpjMnF5VGpEeVczU3hPMDc0RTVaMGJfdW9FanRybzhPeHdWX1Q2bHlMSlNRQi1vRUloMUFVS3BHMmNDaW8wVGc?oc=5",
+    "outlet": "Newsweek",
+    "seen": "18 Nov 2026",
+    "via": "Google News RSS"
    }
   ]
  }
