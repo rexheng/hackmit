@@ -155,13 +155,13 @@
  },
  "registry": {
   "url": "https://comptroller.texas.gov/taxes/data-centers/data-center-lists.php",
-  "certified_facilities": 237,
+  "certified_facilities": 242,
   "by_owner": {
    "Amazon Web Services": 17,
    "Microsoft": 16,
    "Google": 20,
    "Meta": 0,
-   "Digital Realty": 1,
+   "Digital Realty": 2,
    "CyrusOne": 3,
    "Equinix": 0,
    "Oracle": 26,
@@ -973,7 +973,7 @@
      "wue_grade": null,
      "talk_grade": "D",
      "claims_checked": 4,
-     "state_tax_certificates": 1
+     "state_tax_certificates": 2
     },
     {
      "owner": "Lumen Technologies",
